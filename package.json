@@ -2,7 +2,7 @@
   "name": "mace",
   "displayName": "Mace",
   "description": "Official language support for Mace configuration files.",
-  "version": "0.0.2",
+  "version": "1.0.0",
   "publisher": "SheltonLouis",
   "author": "Shelton Louis <louisshelton0@gmail.com>",
   "license": "MIT",
