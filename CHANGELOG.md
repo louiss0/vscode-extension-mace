@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.0.0]
+
+- Release the first stable version of the Mace language extension.
+- Pin downloaded language-server binaries to the Mace 1.0.0 release.
+- Support the Mace language created in 2026.
+
 ## [0.0.2]
 
 - Add Tree-sitter-parity TextMate highlighting, snippets, indentation, and language configuration.
