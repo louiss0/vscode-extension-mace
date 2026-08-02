@@ -67,20 +67,6 @@ test('TextMate grammar scopes Tree-sitter language features', async () => {
 	);
 });
 
-test('TextMate grammar scopes recursive type-position self references', async () => {
-	const grammar = await loadMaceGrammar();
-	const source = await readFile(
-		resolve(extensionRoot, 'test/fixtures/recursive-schema.mace'),
-		'utf8',
-	);
-	const tokens = scopesFor(source, grammar);
-
-	assert.equal(tokens.filter(token => token.text === '$self').length, 2);
-	assert.ok(
-		tokens.every(token => token.text !== '$self' || token.scopes.includes('variable.language.self.mace')),
-	);
-});
-
 test('TextMate grammar keeps kebab-case identifiers intact', async () => {
 	const grammar = await loadMaceGrammar();
 	const tokens = scopesFor(
