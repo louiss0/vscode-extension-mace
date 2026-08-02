@@ -1,0 +1,12 @@
+|===|
+schema Node: {
+  value: string,
+  children?: array<$self>,
+};
+
+{ value: string, children?: array<$self>, } root = {
+  value: "root",
+  children: [{ value: "leaf", }],
+};
+|===|
+[output = 'data'] { root: root, }
