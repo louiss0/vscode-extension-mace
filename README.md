@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/mace-icon.png" alt="Mace" width="256">
+</p>
+
 # Mace for Visual Studio Code
 
 Official language support for the [Mace configuration language](https://github.com/louiss0/mace).

@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.0.1]
+
+- Add the official Mace icon to the extension and Marketplace package.
+- Pin downloaded language-server binaries to the Mace 1.0.1 release.
+
 ## [1.0.0]
 
 - Release the first stable version of the Mace language extension.
